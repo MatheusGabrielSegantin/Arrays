@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var frutas = ["Banana", "Abacate","Uva","Morango"]
+
+        // Conta a quantidade de itens
+        console.log(frutas.length)
+
+        // Mostra a lista no inspecionar -> console no navegador
+        console.log(frutas)
+
+        // .push Adiciona item na lista
+        frutas.push("kiwi")
+        
+        // .unshift Adiciona no inicio da lista
+        frutas.unshift("Abacaxi")
+        
+        // .reverse Inverte a lista
+        frutas.reverse()
+        console.log(frutas)
+
+        // ---------------------------------------------------------
+
+        var palavra = "Calopsita"
+        console.log("A palavra tem: " + palavra.length + " letras" )
+
+        // ---------------------------------------------------------
+
+        var pessoas= ["Jose", "Pedro", "Ana", "Maria"]
+        
+        // Exibe todos os nomes de dentro da lista
+        for (var nome of pessoas){
+            // alert(nome)
+        }
+
+        // ---------------------------------------------------------
+        var numeros = [5,6,3,2,1]
+        var total = 0   
+        // Soma os valores de dentro da lista
+        for (var num of numeros){
+            total = total + num
+        }
+        console.log(total)
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
